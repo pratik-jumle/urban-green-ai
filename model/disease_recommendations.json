@@ -1,0 +1,351 @@
+{
+    "Chrysanthemum_Bacterial_Leaf_Spot": {
+      "care": [
+        "Remove infected leaves immediately",
+        "Avoid splashing water on leaves",
+        "Improve air circulation around the plant"
+      ],
+      "nutrients": [
+        "Potassium-rich fertilizer",
+        "Organic compost"
+      ],
+      "prevention": [
+        "Water plants at soil level",
+        "Disinfect pruning tools",
+        "Avoid overcrowding plants"
+      ]
+    },
+  
+    "Chrysanthemum_Healthy": {
+      "care": [
+        "Maintain regular watering",
+        "Provide bright indirect sunlight"
+      ],
+      "nutrients": [
+        "Balanced NPK fertilizer once a month"
+      ],
+      "prevention": [
+        "Inspect leaves weekly",
+        "Maintain clean pots and soil"
+      ]
+    },
+  
+    "Chrysanthemum_Septoria_Leaf_Spot": {
+      "care": [
+        "Remove affected leaves",
+        "Avoid overhead watering",
+        "Improve ventilation"
+      ],
+      "nutrients": [
+        "Potassium fertilizer",
+        "Organic manure"
+      ],
+      "prevention": [
+        "Use disease-free soil",
+        "Apply neem oil spray weekly",
+        "Avoid wet foliage"
+      ]
+    },
+  
+    "Hibiscus_Blight": {
+      "care": [
+        "Prune infected parts",
+        "Reduce watering frequency",
+        "Keep plant in sunny area"
+      ],
+      "nutrients": [
+        "Phosphorus-rich fertilizer",
+        "Compost"
+      ],
+      "prevention": [
+        "Avoid water stagnation",
+        "Ensure good drainage",
+        "Remove fallen leaves"
+      ]
+    },
+  
+    "Hibiscus_Healthy": {
+      "care": [
+        "Water regularly but do not overwater",
+        "Ensure adequate sunlight"
+      ],
+      "nutrients": [
+        "Balanced fertilizer every 2–3 weeks"
+      ],
+      "prevention": [
+        "Regular pruning",
+        "Check for pests weekly"
+      ]
+    },
+  
+    "Hibiscus_Necrosis": {
+      "care": [
+        "Remove dead or blackened leaves",
+        "Reduce stress from overwatering",
+        "Improve soil aeration"
+      ],
+      "nutrients": [
+        "Calcium supplement",
+        "Organic compost"
+      ],
+      "prevention": [
+        "Avoid excessive fertilizers",
+        "Maintain consistent watering schedule"
+      ]
+    },
+  
+    "Hibiscus_Scorch": {
+      "care": [
+        "Move plant away from direct harsh sunlight",
+        "Increase watering slightly",
+        "Provide partial shade"
+      ],
+      "nutrients": [
+        "Balanced fertilizer",
+        "Micronutrient mix"
+      ],
+      "prevention": [
+        "Avoid afternoon sun exposure",
+        "Mulch soil surface"
+      ]
+    },
+  
+    "Money Plant_Money_Plant_Bacterial_Wilt": {
+      "care": [
+        "Remove severely infected plants",
+        "Avoid overwatering",
+        "Improve drainage"
+      ],
+      "nutrients": [
+        "Potassium fertilizer",
+        "Organic compost"
+      ],
+      "prevention": [
+        "Use sterilized soil",
+        "Avoid stagnant water",
+        "Clean pots regularly"
+      ]
+    },
+  
+    "Money Plant_Money_Plant_Chlorosis": {
+      "care": [
+        "Improve sunlight exposure",
+        "Correct watering practices",
+        "Check soil pH"
+      ],
+      "nutrients": [
+        "Iron supplement",
+        "Micronutrient fertilizer"
+      ],
+      "prevention": [
+        "Use balanced fertilizer",
+        "Avoid waterlogged soil"
+      ]
+    },
+  
+    "Money Plant_Money_Plant_Healthy": {
+      "care": [
+        "Water once soil surface dries",
+        "Provide indirect sunlight"
+      ],
+      "nutrients": [
+        "Liquid organic fertilizer once a month"
+      ],
+      "prevention": [
+        "Wipe leaves regularly",
+        "Avoid excessive watering"
+      ]
+    },
+  
+    "Money Plant_Money_Plant_Manganese_Toxicity": {
+      "care": [
+        "Flush soil with clean water",
+        "Reduce fertilizer usage",
+        "Repot if necessary"
+      ],
+      "nutrients": [
+        "Balanced fertilizer (low micronutrients)"
+      ],
+      "prevention": [
+        "Avoid over-fertilization",
+        "Check soil nutrient levels"
+      ]
+    },
+  
+    "Rose_Black_Spot": {
+      "care": [
+        "Remove infected leaves immediately",
+        "Avoid overhead watering",
+        "Ensure good air circulation"
+      ],
+      "nutrients": [
+        "Potassium-rich fertilizer",
+        "Vermicompost"
+      ],
+      "prevention": [
+        "Prune regularly",
+        "Use neem oil spray weekly",
+        "Keep foliage dry"
+      ]
+    },
+  
+    "Rose_Downy_Mildew": {
+      "care": [
+        "Remove infected leaves",
+        "Reduce humidity",
+        "Improve airflow"
+      ],
+      "nutrients": [
+        "Balanced NPK fertilizer"
+      ],
+      "prevention": [
+        "Avoid watering leaves",
+        "Ensure sunlight exposure"
+      ]
+    },
+  
+    "Rose_Healthy": {
+      "care": [
+        "Water regularly",
+        "Provide full sunlight"
+      ],
+      "nutrients": [
+        "Rose-specific fertilizer every 2 weeks"
+      ],
+      "prevention": [
+        "Prune regularly",
+        "Inspect leaves weekly"
+      ]
+    },
+  
+    "Rose_Mosaic_Virus": {
+      "care": [
+        "Remove infected plant",
+        "Avoid sharing tools"
+      ],
+      "nutrients": [
+        "Organic compost"
+      ],
+      "prevention": [
+        "Use virus-free planting material",
+        "Disinfect pruning tools"
+      ]
+    },
+  
+    "Rose_Powdery_Mildew": {
+      "care": [
+        "Remove affected leaves",
+        "Increase sunlight",
+        "Reduce humidity"
+      ],
+      "nutrients": [
+        "Calcium supplement",
+        "Balanced fertilizer"
+      ],
+      "prevention": [
+        "Avoid overcrowding",
+        "Spray neem oil weekly"
+      ]
+    },
+  
+    "Rose_Rust": {
+      "care": [
+        "Remove infected leaves",
+        "Improve air circulation"
+      ],
+      "nutrients": [
+        "Potassium-rich fertilizer"
+      ],
+      "prevention": [
+        "Avoid wet foliage",
+        "Maintain proper spacing"
+      ]
+    },
+  
+    "Rose_Yellow_Mosaic_Virus": {
+      "care": [
+        "Remove infected plant",
+        "Avoid propagation from infected plants"
+      ],
+      "nutrients": [
+        "Organic compost"
+      ],
+      "prevention": [
+        "Use certified healthy plants",
+        "Control insect vectors"
+      ]
+    },
+  
+    "Turmeric_Aphid_Infestation": {
+      "care": [
+        "Wash leaves with mild soap solution",
+        "Remove heavily infested parts"
+      ],
+      "nutrients": [
+        "Balanced fertilizer",
+        "Organic manure"
+      ],
+      "prevention": [
+        "Spray neem oil weekly",
+        "Monitor aphids regularly"
+      ]
+    },
+  
+    "Turmeric_Blotch": {
+      "care": [
+        "Remove infected leaves",
+        "Avoid water stagnation"
+      ],
+      "nutrients": [
+        "Potassium fertilizer"
+      ],
+      "prevention": [
+        "Improve drainage",
+        "Avoid overcrowding"
+      ]
+    },
+  
+    "Turmeric_Healthy": {
+      "care": [
+        "Maintain regular watering",
+        "Provide partial sunlight"
+      ],
+      "nutrients": [
+        "Organic compost once a month"
+      ],
+      "prevention": [
+        "Inspect leaves regularly",
+        "Maintain soil hygiene"
+      ]
+    },
+  
+    "Turmeric_Leaf_Necrosis": {
+      "care": [
+        "Remove dead leaf tissue",
+        "Improve watering schedule"
+      ],
+      "nutrients": [
+        "Calcium supplement",
+        "Balanced fertilizer"
+      ],
+      "prevention": [
+        "Avoid water stress",
+        "Ensure proper drainage"
+      ]
+    },
+  
+    "Turmeric_Leaf_Spot": {
+      "care": [
+        "Remove infected leaves",
+        "Improve airflow"
+      ],
+      "nutrients": [
+        "Potassium-rich fertilizer"
+      ],
+      "prevention": [
+        "Avoid wet foliage",
+        "Apply neem oil spray"
+      ]
+    }
+  }
+  
